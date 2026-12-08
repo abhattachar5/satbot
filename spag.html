@@ -92,7 +92,7 @@ const SS = {
   qHeader: { display:'flex', justifyContent:'space-between', alignItems:'center', marginBottom:'.4rem' },
   qNumLabel: { fontSize:'.72rem', fontWeight:600, color:'#6b7280', letterSpacing:'.08em', textTransform:'uppercase' },
   topicChip: { fontSize:'.68rem', fontWeight:600, padding:'.15rem .55rem', borderRadius:'100px', background:'#ede9fe', color:'#7c3aed' },
-  qText: { fontSize:'1rem', fontWeight:500, color:'#1c1c1e', lineHeight:1.6, marginBottom:'1rem', whiteSpace:'pre-line' },
+  qText: { fontSize:'1rem', fontWeight:500, color:'#1c1c1e', lineHeight:1.6, marginBottom:'1rem', whiteSpace:'pre-wrap' },
   optionsGrid: { display:'flex', flexDirection:'column', gap:'.5rem' },
   optionBtn: (sel) => ({ textAlign:'left', padding:'.65rem 1rem', border:`1.5px solid ${sel?'#7c3aed':'#e5e4e0'}`, borderRadius:'8px', background:sel?'#ede9fe':'#fff', fontFamily:"'DM Sans',sans-serif", fontSize:'.9rem', cursor:'pointer', display:'flex', alignItems:'center', gap:'.6rem', fontWeight:sel?600:400 }),
   optionDot: (sel) => ({ width:'16px', height:'16px', borderRadius:'50%', border:sel?'none':'1.5px solid #d1d5db', background:sel?'#7c3aed':'transparent', flexShrink:0, display:'flex', alignItems:'center', justifyContent:'center' }),
@@ -161,7 +161,7 @@ function Results({ qs, year, answers, onRetry, onBack }) {
               <span style={{fontSize:'.72rem',fontWeight:600,color:'#6b7280',textTransform:'uppercase',letterSpacing:'.07em'}}>Q{q.id} · {q.marks} mark</span>
               <span style={{fontSize:'.68rem',fontWeight:600,padding:'.15rem .55rem',borderRadius:'100px',background:'#ede9fe',color:'#7c3aed'}}>{q.topic}</span>
             </div>
-            <div style={{fontSize:'.92rem',fontWeight:500,marginBottom:'.4rem',whiteSpace:'pre-line',lineHeight:1.5}}>{q.q}</div>
+            <div style={{fontSize:'.92rem',fontWeight:500,marginBottom:'.4rem',whiteSpace:'pre-wrap',lineHeight:1.5}}>{q.q}</div>
             {ok
               ? <div style={{fontSize:'.82rem',fontWeight:700,color:'#059669'}}>✓ Correct — {q.answer}</div>
               : <div>

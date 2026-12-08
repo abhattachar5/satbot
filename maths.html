@@ -162,7 +162,7 @@ const S = {
   instrBox: { background:'#eff6ff', border:'1.5px solid #bfdbfe', borderRadius:'10px', padding:'1rem 1.25rem', marginBottom:'2rem', fontSize:'.875rem', color:'#1e40af', lineHeight:1.6 },
   qCard: (focus) => ({ background:'#fff', border:`1.5px solid ${focus?'#2563eb':'#e5e4e0'}`, borderRadius:'12px', padding:'1.5rem', marginBottom:'1rem' }),
   qNum: { fontSize:'.72rem', fontWeight:600, color:'#6b7280', letterSpacing:'.08em', textTransform:'uppercase', marginBottom:'.35rem' },
-  qText: { fontSize:'1.05rem', fontWeight:500, color:'#1c1c1e', lineHeight:1.55, marginBottom:'1rem', whiteSpace:'pre-line' },
+  qText: { fontSize:'1.05rem', fontWeight:500, color:'#1c1c1e', lineHeight:1.55, marginBottom:'1rem', whiteSpace:'pre-wrap' },
   input: { width:'100%', fontSize:'1rem', padding:'.55rem .85rem', border:'1.5px solid #e5e4e0', borderRadius:'8px', fontFamily:"'DM Sans',sans-serif", background:'#fff' },
   markChip: { fontSize:'.72rem', color:'#6b7280', marginTop:'.4rem' },
   stickyFooter: { position:'fixed', bottom:0, left:0, right:0, background:'#fff', borderTop:'1.5px solid #e5e4e0', padding:'.75rem 2rem', display:'flex', alignItems:'center', justifyContent:'space-between', zIndex:200 },
@@ -222,7 +222,7 @@ function Results({ paper, year, answers, onRetry, onBack }) {
         return (
           <div key={q.id} style={S.rcCard(ok)}>
             <div style={{fontSize:'.72rem',fontWeight:600,color:'#6b7280',marginBottom:'.3rem'}}>Q{q.id} · {q.mark} mark{q.mark>1?'s':''}</div>
-            <div style={{fontSize:'.9rem',fontWeight:500,marginBottom:'.4rem',whiteSpace:'pre-line'}}>{q.q}</div>
+            <div style={{fontSize:'.9rem',fontWeight:500,marginBottom:'.4rem',whiteSpace:'pre-wrap'}}>{q.q}</div>
             {ok
               ? <div style={{fontSize:'.82rem',fontWeight:700,color:'#059669'}}>✓ Correct — {q.answer}</div>
               : <div>
